@@ -10,7 +10,7 @@ All shops, people, phone numbers and amounts shown here are made-up demo data.
 
 | Username | Password |
 | --- | --- |
-| `dhimam.demo` | `PUT-DEMO-PASSWORD-HERE` |
+| `dhimam.demo` | `mo12345MO@@` |
 
 The demo account is view-only: browse everything, nothing is saved. The server sleeps when idle, so the first page can take about a minute to open.
 
