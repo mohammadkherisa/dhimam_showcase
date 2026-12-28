@@ -49,3 +49,25 @@ Each currency is totalled on its own, never mixed or converted.
 
 ## Mobile app
 ![Android app: dashboard, customers and customer statement](screenshots/10-mobile.png)
+
+## Telegram assistant
+
+The owner or the accountant writes to a Telegram bot in everyday Arabic, and the bot prepares the entry. **Nothing is recorded until they press "Confirm"** on the summary.
+
+| Message | What the bot does |
+| --- | --- |
+| `سعيد دفع ٥٠ ألف` (Saeed paid 50,000) | Prepares a cash payment and applies it to the customer's oldest due debts first |
+| `أعطيت أبو خالد دين ١٢٠ ألف لشهر` (I gave Abu Khaled 120,000 on credit for a month) | Prepares a debt due in 30 days |
+| `كم على سعيد؟` (How much does Saeed owe?) | Answers with the balance |
+| `كشف حساب سعيد` (Saeed's statement) | Lists the latest debts and payments |
+
+- The same actions are available as buttons (`/menu`) for those who prefer tapping to typing.
+- The summary shows the amount in digits and in words, so a wrong zero is noticed before confirming.
+- If several customers match a name, the bot asks which one.
+- Pressing "Confirm" twice records the entry once.
+- A chat is linked with a one-time code; private chats only, and the user's role and the shop's subscription rules still apply.
+- The owner can receive a daily report: who owes the most and what is overdue.
+
+Messages are read by built-in rules that work without any external service. An optional language-model parser (Claude API) can be enabled for messages the rules cannot read; it only interprets the text and never records anything by itself.
+
+The bot runs as a separate process and **is not enabled on the hosted live demo**.
