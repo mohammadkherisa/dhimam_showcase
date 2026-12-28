@@ -4,6 +4,16 @@ A debt ledger for shops: customers, debts, payments and financial reports, on th
 
 All shops, people, phone numbers and amounts shown here are made-up demo data.
 
+## Live demo
+
+**https://dhimam-frankfurt.onrender.com**
+
+| Username | Password |
+| --- | --- |
+| `dhimam.demo` | `PUT-DEMO-PASSWORD-HERE` |
+
+The demo account is view-only: browse everything, nothing is saved. The server sleeps when idle, so the first page can take about a minute to open.
+
 ## Dashboard
 Outstanding debts, collections, overdue amount and collection rate.
 
